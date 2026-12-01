@@ -1,0 +1,14 @@
+// Same settings Cloudflare generated automatically on every build until now,
+// plus not_found_handling so /404.html is shown for addresses that don't exist.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "blog",
+  "compatibility_date": "2026-11-29",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

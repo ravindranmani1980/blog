@@ -234,6 +234,43 @@ nav a[aria-current="page"] { color: var(--lime); }
   letter-spacing: .16em;
 }
 .referral-button { margin-top: 20px; }
+.inline-disclosure {
+  max-width: 460px;
+  margin: 14px 0 0;
+  color: var(--ink-soft);
+  font-size: .82rem;
+  line-height: 1.5;
+}
+.inline-disclosure strong { color: var(--green-dark); font-weight: 650; }
+.terms-list {
+  margin: 16px 0 6px;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-soft);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.terms-list li {
+  position: relative;
+  padding: 9px 0 9px 22px;
+  border-top: 1px solid #dde2d3;
+}
+.terms-list li:first-child { border-top: 0; }
+.terms-list li::before {
+  position: absolute;
+  top: 16px;
+  left: 2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--lime);
+  box-shadow: 0 0 0 2px var(--green);
+  content: "";
+}
+.referral-card .card-note a { color: var(--green); }
+.not-found-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.page-404 { display: flex; min-height: 100vh; flex-direction: column; }
+.page-404 main { flex: 1; background: var(--green-dark); }
 .referral-card .card-note {
   margin: 17px 0 0;
   color: #69736a;
