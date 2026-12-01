@@ -1,0 +1,10 @@
+# Files in the repo that should not be published on blog.ravindran.in
+.git
+.github
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+wrangler.jsonc
+CNAME
+README.md

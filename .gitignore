@@ -1,0 +1,4 @@
+# Local Wrangler files (never commit)
+.wrangler/
+node_modules/
+.dev.vars*
