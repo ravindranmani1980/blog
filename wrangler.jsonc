@@ -1,5 +1,6 @@
 // Same settings Cloudflare generated automatically on every build until now,
-// plus not_found_handling so /404.html is shown for addresses that don't exist.
+// plus not_found_handling so /404.html is shown for addresses that don't exist,
+// and an empty previews block for branch preview builds.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "blog",
@@ -10,5 +11,7 @@
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
-  }
+  },
+  // Needed by Cloudflare's branch preview builds (`wrangler preview`). Empty is fine.
+  "previews": {}
 }
