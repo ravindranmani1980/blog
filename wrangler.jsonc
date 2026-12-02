@@ -8,6 +8,11 @@
   "observability": {
     "enabled": true
   },
+  // The blog is served only at blog.ravindran.in. Keep the *.workers.dev address off.
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "blog.ravindran.in", "custom_domain": true }
+  ],
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
