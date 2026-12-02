@@ -1,4 +1,4 @@
-/* blog.ravindran.in — same look as ravindran.in (navy + amber, Source Serif 4 / IBM Plex) */
+/* ManiQ blog: navy + amber, Source Serif 4 / IBM Plex */
 :root {
   --navy-deep: #081420;
   --navy: #0E2238;
@@ -88,8 +88,19 @@ img, video { max-width: 100%; }
   text-decoration: none;
 }
 .brand:hover { color: var(--paper); }
-.brand img { display: block; width: 53px; height: 32px; }
-.brand .accent { color: var(--accent); }
+.monogram {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  color: var(--paper);
+  font: 700 .82rem var(--serif);
+  letter-spacing: .02em;
+}
 .brand .section { color: #8FA3B0; font-weight: 400; }
 .site-nav { display: flex; gap: 24px; font-size: .92rem; }
 .site-nav a {
