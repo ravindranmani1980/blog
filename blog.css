@@ -207,6 +207,7 @@ h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; }
   text-decoration: none;
 }
 .offer-cta:hover { background: var(--accent-soft); color: var(--navy-deep); }
+.offer-note { margin: 12px 0 0; color: var(--muted-on-navy); font-size: .85rem; line-height: 1.5; }
 .offer-disclosure { margin: 14px 0 0; color: var(--muted-on-navy); font-size: .8rem; line-height: 1.5; }
 .offer-disclosure strong { color: var(--accent-soft); }
 
@@ -241,6 +242,25 @@ h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; }
   font: 600 .95rem var(--mono);
 }
 .steps strong { color: var(--ink); }
+
+/* Offer tiles (what a link gets you) */
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+}
+.offer-tile {
+  padding: 18px 20px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: #fff;
+}
+.offer-tile p { margin: 0; color: var(--ink-body); font-size: .95rem; line-height: 1.5; }
+.offer-tile .tile-kicker { color: var(--ink-soft); font: 500 .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.offer-tile .tile-value { margin: 6px 0 4px; color: var(--navy); font: 700 1.6rem/1.15 var(--serif); }
+.offer-tile.muted { background: var(--paper-raised); }
+.offer-tile.muted .tile-value { color: var(--ink-soft); }
+.list-title { margin: 22px 0 10px; font-family: var(--serif); font-size: 1.15rem; }
 
 /* Who qualifies */
 .checklist {
