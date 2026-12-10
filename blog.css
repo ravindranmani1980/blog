@@ -310,6 +310,51 @@ h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; }
 .not-found { max-width: 640px; padding: 40px 0 24px; }
 .not-found .links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; font-weight: 600; }
 
+/* Home page (maniq.cc) */
+.home-hero { background: var(--navy); color: var(--paper); border-bottom: 1px solid var(--line-soft); }
+.home-hero .wrap { max-width: var(--max); margin: 0 auto; padding: 72px 28px 64px; }
+.home-kicker {
+  margin: 0 0 14px;
+  color: var(--accent-soft);
+  font: 500 .78rem var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.home-hero h1 { max-width: 760px; margin-bottom: 18px; color: var(--paper); }
+.home-hero .lede { max-width: 640px; color: var(--muted-on-navy); }
+.home-cta {
+  margin-top: 28px;
+  min-height: 50px;
+  padding: 0 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--navy-deep);
+  font-weight: 600;
+  text-decoration: none;
+}
+.home-cta:hover { background: var(--accent-soft); color: var(--navy-deep); }
+.home-section-title { margin-top: 0; }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.hub-card {
+  padding: 26px 28px;
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+  border-radius: 6px;
+  background: #fff;
+}
+.hub-addr { margin: 0 0 6px; color: var(--ink-soft); font: .8rem var(--mono); }
+.hub-card h3 { margin: 0 0 8px; font: 600 1.6rem/1.2 var(--serif); }
+.hub-card h3 a { text-decoration: none; }
+.hub-card h3 a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.hub-card > p { margin: 0 0 16px; color: var(--ink-body); }
+.hub-card .hub-sub { margin: 0 0 6px; color: var(--ink-soft); font: 500 .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.hub-posts { margin: 0 0 18px; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+.hub-posts li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: .95rem; }
+.hub-posts time { flex: none; color: var(--ink-soft); font: .8rem/1.9 var(--mono); }
+
 /* Footer */
 .site-footer { background: var(--navy-deep); color: var(--muted-on-navy); font-size: .85rem; }
 .site-footer .wrap {
@@ -334,6 +379,9 @@ h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; }
   .site-header .wrap { padding: 10px 18px; }
   .site-nav { gap: 18px; }
   .page { padding: 32px 18px 64px; }
+  .home-hero .wrap { padding: 48px 18px 44px; }
+  .hub-grid { grid-template-columns: minmax(0, 1fr); }
+  .hub-card { padding: 22px 20px; }
   .offer { padding: 22px; }
   .checklist { padding: 4px 16px; }
   .post-card .when { flex-basis: 100%; }

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blog.ravindran.in/sitemap.xml
+Sitemap: https://blog.maniq.cc/sitemap.xml

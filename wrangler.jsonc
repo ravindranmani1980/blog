@@ -1,21 +1,29 @@
-// Same settings Cloudflare generated automatically on every build until now,
-// plus not_found_handling so /404.html is shown for addresses that don't exist,
-// and an empty previews block for branch preview builds.
+// One Worker for two sites: maniq.cc (home page, home/ folder) and blog.maniq.cc (the blog).
+// src/worker.js picks the site by address and redirects old ones:
+// blog.ravindran.in -> blog.maniq.cc, www.maniq.cc -> maniq.cc.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "blog",
+  "main": "src/worker.js",
   "compatibility_date": "2026-11-29",
   "observability": {
     "enabled": true
   },
-  // The blog is served only at blog.ravindran.in. Keep the *.workers.dev address off.
+  // Keep the *.workers.dev address off.
   "workers_dev": false,
   "routes": [
+    { "pattern": "maniq.cc", "custom_domain": true },
+    { "pattern": "www.maniq.cc", "custom_domain": true },
+    { "pattern": "blog.maniq.cc", "custom_domain": true },
+    // Old address: kept only so src/worker.js can send visitors to blog.maniq.cc.
     { "pattern": "blog.ravindran.in", "custom_domain": true }
   ],
   "assets": {
     "directory": ".",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Every request goes through src/worker.js first, so each address gets the right site.
+    "run_worker_first": true
   },
   // Needed by Cloudflare's branch preview builds (`wrangler preview`). Empty is fine.
   "previews": {}
