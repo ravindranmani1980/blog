@@ -1,6 +1,5 @@
-// One Worker for two sites: maniq.cc (home page, home/ folder) and blog.maniq.cc (the blog).
-// src/worker.js picks the site by address and redirects old ones:
-// blog.ravindran.in -> blog.maniq.cc, www.maniq.cc -> maniq.cc.
+// The blog at blog.maniq.cc. The maniq.cc home page is a separate repo and Worker (maniq-home).
+// src/worker.js redirects the old address blog.ravindran.in -> blog.maniq.cc.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "blog",
@@ -12,8 +11,6 @@
   // Keep the *.workers.dev address off.
   "workers_dev": false,
   "routes": [
-    { "pattern": "maniq.cc", "custom_domain": true },
-    { "pattern": "www.maniq.cc", "custom_domain": true },
     { "pattern": "blog.maniq.cc", "custom_domain": true },
     // Old address: kept only so src/worker.js can send visitors to blog.maniq.cc.
     { "pattern": "blog.ravindran.in", "custom_domain": true }
@@ -22,7 +19,7 @@
     "directory": ".",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // Every request goes through src/worker.js first, so each address gets the right site.
+    // Every request goes through src/worker.js first, so blog.ravindran.in is redirected.
     "run_worker_first": true
   },
   // Needed by Cloudflare's branch preview builds (`wrangler preview`). Empty is fine.
