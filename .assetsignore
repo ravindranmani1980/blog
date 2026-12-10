@@ -1,4 +1,4 @@
-# Files in the repo that should not be published on blog.ravindran.in
+# Files in the repo that should not be published (blog.maniq.cc and maniq.cc)
 .git
 .github
 .gitignore
@@ -8,3 +8,4 @@ node_modules
 wrangler.jsonc
 CNAME
 README.md
+src
