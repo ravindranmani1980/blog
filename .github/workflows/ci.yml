@@ -1,0 +1,22 @@
+name: Maniq Blog CI
+on:
+    push:
+    pull_request:
+    workflow_dispatch:
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - name: Install Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '22'
+            - name: Check required files
+              run: |
+                 for f in index.html 404.html blog.css robots.txt sitemap.xml _redirects; do
+                    test -f "dist/$f" || { echo "Missing dist/$f"; exit 1; }
+                 done
+            - name: Check sitemap.xml is valid XML
+              run: python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('dist/sitemap.xml'); print('sitemap OK')"
