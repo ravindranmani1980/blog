@@ -1,4 +1,4 @@
-# Files in the repo that should not be published (blog.maniq.cc and maniq.cc)
+# Files in the repo that should not be published on blog.maniq.cc
 .git
 .github
 .gitignore
