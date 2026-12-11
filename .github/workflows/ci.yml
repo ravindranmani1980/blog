@@ -17,3 +17,8 @@ jobs:
           done
       - name: Check sitemap.xml is valid XML
         run: python3 -c "import xml.dom.minidom; xml.dom.minidom.parse('dist/sitemap.xml'); print('sitemap OK')"
+      - name: No inline scripts (CSP would block them)
+        run: |
+          if grep -n "<script>" dist/*.html; then
+            echo "Inline <script> found. Move it to blog.js."; exit 1
+          fi
