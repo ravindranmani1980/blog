@@ -12,7 +12,7 @@ jobs:
             - name: Install Node.js
               uses: actions/setup-node@v4
               with:
-                  node-version: '22'
+                  node-version: '24'
             - name: Check required files
               run: |
                  for f in index.html 404.html blog.css robots.txt sitemap.xml _redirects; do
