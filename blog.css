@@ -341,3 +341,4 @@ h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+.not-found .lede { margin-top: 16px; }
